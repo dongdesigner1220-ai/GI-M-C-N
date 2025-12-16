@@ -1,0 +1,7 @@
+{
+  "name": "NutriPlan AI",
+  "description": "Smart calorie tracking and meal planning powered by Gemini AI. Identify food from photos and generate personalized meal plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
